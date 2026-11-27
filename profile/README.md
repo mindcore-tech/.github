@@ -15,6 +15,7 @@ Linkedin: [https://in.linkedin.com/company/mindcoredk](https://in.linkedin.com/c
 ### 📝 Latest Blog Posts activities
 
 <!-- LATESTACTIVITYBLOG:START -->
+- [Migrating Calendar Sharing Policies to Cross Tenant M365 Collaboration](https://blog.mindcore.dk/2026/11/migrating-calendar-sharing-policies-to-cross-tenant-m365-collaboration/)
 - [What’s new in Windows Server 2025 + an update in the field!](https://blog.mindcore.dk/2026/11/whats-new-in-windows-server-2025-an-update-in-the-field/)
 - [Minimizing Active Directory](https://blog.mindcore.dk/2026/10/minimizing-active-directory/)
 - [Migrating Apple Enrollment Profiles to Enrollment Time Grouping Policies](https://blog.mindcore.dk/2026/10/migrating-apple-enrollment-profiles-to-enrollment-time-grouping-policies/)
@@ -39,7 +40,6 @@ Linkedin: [https://in.linkedin.com/company/mindcoredk](https://in.linkedin.com/c
 - [Mindcore i det daglige – Del 1](https://blog.mindcore.dk/2026/03/mindcore-i-det-daglige-del-1/)
 - [Microsoft 365 E7: The Frontier Suite and the Rise of AI Agents](https://blog.mindcore.dk/2026/03/microsoft-365-e7-the-frontier-suite-and-the-rise-of-ai-agents/)
 - [Microsoft Graph – Remembered to restict Mail.Send Application Permission? &lpar;App Access Policies&rpar;](https://blog.mindcore.dk/2026/02/microsoft-graph-remembered-to-restict-mail-send-application-permission-app-access-policies/)
-- [June 2026: Secure Boot Certificates are expiring – Help is on the way](https://blog.mindcore.dk/2026/02/windows-secure-boot-certificate-expiration-2026/)
 <!-- LATESTACTIVITYBLOG:END -->
 
 ### 📞 **Contact us**
