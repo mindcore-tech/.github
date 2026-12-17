@@ -15,6 +15,7 @@ Linkedin: [https://in.linkedin.com/company/mindcoredk](https://in.linkedin.com/c
 ### 📝 Latest Blog Posts activities
 
 <!-- LATESTACTIVITYBLOG:START -->
+- [Windows Server in Microsoft Intune, part 1: Enrollment](https://blog.mindcore.dk/2026/12/windows-server-in-microsoft-intune-part-1-enrollment/)
 - [Migrating Calendar Sharing Policies to Cross Tenant M365 Collaboration](https://blog.mindcore.dk/2026/11/migrating-calendar-sharing-policies-to-cross-tenant-m365-collaboration/)
 - [What’s new in Windows Server 2025 + an update in the field!](https://blog.mindcore.dk/2026/11/whats-new-in-windows-server-2025-an-update-in-the-field/)
 - [Minimizing Active Directory](https://blog.mindcore.dk/2026/10/minimizing-active-directory/)
@@ -39,7 +40,6 @@ Linkedin: [https://in.linkedin.com/company/mindcoredk](https://in.linkedin.com/c
 - [Strengthening Your Last Line of Defense: Hardening Intune After the Stryker Attack](https://blog.mindcore.dk/2026/03/strengthening-your-last-line-of-defense-hardening-intune-after-the-stryker-attack/)
 - [Mindcore i det daglige – Del 1](https://blog.mindcore.dk/2026/03/mindcore-i-det-daglige-del-1/)
 - [Microsoft 365 E7: The Frontier Suite and the Rise of AI Agents](https://blog.mindcore.dk/2026/03/microsoft-365-e7-the-frontier-suite-and-the-rise-of-ai-agents/)
-- [Microsoft Graph – Remembered to restict Mail.Send Application Permission? &lpar;App Access Policies&rpar;](https://blog.mindcore.dk/2026/02/microsoft-graph-remembered-to-restict-mail-send-application-permission-app-access-policies/)
 <!-- LATESTACTIVITYBLOG:END -->
 
 ### 📞 **Contact us**
